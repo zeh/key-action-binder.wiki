@@ -8,4 +8,4 @@ Then, anywhere in your game's setup block, create a `KeyActionBinder` instance.
 
 This is the only instance you need to have available, as it will be used when creating and evaluating the status of your input devices. You can create as many instances as you need, although it's unlikely you will need more than one of these at any time.
 
-The next step will be creating bindings linking actions or axis values to your input devices.
+The next step will be [creating some bindings](Using action bindings) linking actions to your input devices. 

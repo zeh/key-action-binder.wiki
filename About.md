@@ -14,3 +14,4 @@ KeyActionBinder is based on [the KeyActionBinder ActionScript library](https://g
  * Self-containment and independence from any other system, framework, or game engine.
  * Auto-management of gamepad order for sensible party/multi-player support.
 
+To learn how to use KeyActionBinder, head over to the [Basic Setup](Basic Setup) page.

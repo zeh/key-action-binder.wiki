@@ -1,6 +1,6 @@
 # Getting started
 
-* About
+* [About](About)
 * Basic setup
 * Using action bindings
 * Using axis bindings
